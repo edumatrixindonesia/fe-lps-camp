@@ -1,0 +1,33 @@
+name: 🚀 Deploy on push main
+
+on: 
+  push:
+    branches:    
+      - main 
+
+jobs:
+  web-deploy:
+    name: 🎉 Deploy
+    runs-on: ubuntu-latest
+    
+    strategy:
+      matrix:
+        node-version: [16.x]
+    
+    steps:
+    - name: 🚚 Get latest code
+      uses: actions/checkout@v2
+
+
+    - name: 🔨 Build Project 
+      run: |
+        npm install
+    
+
+    - name: 📂 Sync files
+      uses: SamKirkland/FTP-Deploy-Action@4.3.3
+      with:
+        server: ftp.edulink-indonesia.com
+        username: ${{ secrets.FTP_USERNAME }}
+        password: ${{ secrets.FTP_PASSWORD }}
+        server-dir: /apps.edulink-indonesia.com/

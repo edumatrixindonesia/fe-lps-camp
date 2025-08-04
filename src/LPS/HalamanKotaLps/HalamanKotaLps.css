@@ -1,0 +1,31 @@
+.parent-text-seo-lps {
+    padding-left: 13%;
+    padding-right: 13%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.text-seo-lps {
+    border-left: 5px solid rgb(240, 111, 6);
+}
+.desk-seo-lps {
+    margin-top: 20px;
+    line-height: 25px;
+}
+
+/* RESPONSIVE */
+@media only screen and (min-width: 320px) and (max-width: 896px) {
+    .parent-text-seo-lps {
+        padding-left: 3%;
+        padding-right: 3%;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+    .text-seo-lps {
+        font-size: 20px;
+       
+    }
+    .desk-seo-lps {
+        font-size: 13px;
+        line-height: 21px;
+    }
+}

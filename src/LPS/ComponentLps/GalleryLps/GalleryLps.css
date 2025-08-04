@@ -1,0 +1,29 @@
+.gallery-kegiatan-lps {
+    width: 30%;
+}
+.top-slider-lps {
+    width: 30%;
+}
+.slider-top-lps {
+    padding-left: 13%;
+    padding-right: 13%;
+}
+.title-gallery-kegiatan-lps {
+    text-align: center;
+    margin-top: 50px;
+    font-weight: 800;
+}
+
+/* RESPONSIVE */
+@media only screen and (min-width: 320px) and (max-width: 896px) {
+    .title-gallery-kegiatan-lps {
+        margin-top: 30px;
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: -20px;
+    }
+    .slider-top-lps {
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+}

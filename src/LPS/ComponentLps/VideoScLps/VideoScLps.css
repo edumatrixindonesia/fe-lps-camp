@@ -1,0 +1,22 @@
+.title-video-sc-lps {
+    color: #004f77;
+    font-weight: 800;
+    text-align: center;
+}
+.parent-box-video-sc-lps {
+    margin-top: 150px;
+    padding-left: 13%;
+    padding-right: 13%;
+}
+
+/* RESPONSIVE */
+@media only screen and (min-width: 320px) and (max-width: 896px) {
+    .parent-box-video-sc-lps {
+        padding-left: 3%;
+        padding-right: 3%;
+        margin-top: 50px;
+    }
+    .title-video-sc-lps {
+        font-size: 23px;
+    }
+}

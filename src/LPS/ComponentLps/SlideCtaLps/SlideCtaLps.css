@@ -1,0 +1,36 @@
+.box-bg-slide-cta {
+    background-image: url("/src/assets/Supercamp/target_belajar/BG_target\ pembelajaran_mob.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 150px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 13%;
+    padding-right: 13%;
+}
+.cta-lps {
+    border-radius: 25px !important;
+}
+.top-slider-lps-mob {
+    display: none;
+}
+
+/* RESPONSIVE */
+@media only screen and (min-width: 320px) and (max-width: 896px) {
+    .box-bg-slide-cta {
+        padding-top: 5px;
+        padding-bottom: 5px;
+        margin-top: 30px;
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+    .cta-lps {
+        border-radius: 10px !important;
+    }
+    .top-slider-lps {
+        display: none;
+    }
+    .top-slider-lps-mob {
+        display: flex;
+    }
+}

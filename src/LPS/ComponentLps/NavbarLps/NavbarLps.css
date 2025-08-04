@@ -1,0 +1,60 @@
+.navbar-lps {
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 15%;
+  padding-right: 15%;
+  z-index: 999;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.logo-nav-lps {
+  width: 8%;
+  cursor: pointer;
+}
+.parent-navbar-lps {
+  display: flex;
+  justify-content: center;
+}
+.button-daftar-sekarang-lps {
+  gap: 5px;
+  background-color: rgb(240, 111, 6);
+  padding: 10px;
+  border-radius: 100px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+}
+.parent-btn-w-quot {
+    display: grid;
+    place-items: center;
+}
+.text-kuota-sc-lps {
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media only screen and (min-width: 320px) and (max-width: 896px) {
+  .logo-nav-lps {
+    width: 25%;
+  }
+  .navbar-lps {
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 13px;
+    padding-bottom: 13px;
+  }
+  .button-daftar-sekarang-lps {
+    font-size: 13px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .text-kuota-sc-lps {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,48 @@
+.box-paket-belajar-supercamp-lps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+.img-paket-supercamp-lps {
+  width: 19%;
+}
+.img-paket-supercamp-lps-images {
+  width: 100%;
+}
+.super-parent-paket-belajar-supercamp-lps {
+  background-image: url("/src/assets/Supercamp/pricelist/bg_PL_supercamp.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.title-paket-belajar-supercamp-lps {
+  text-align: center;
+  font-weight: 900;
+  color: white;
+  font-size: 40px;
+  filter: drop-shadow(0 0 0.2rem rgb(0, 0, 0));
+}
+
+
+/* RESPONSIVE */
+@media only screen and (min-width: 320px) and (max-width: 896px) {
+  .img-paket-supercamp-lps {
+    width: 100%;
+  }
+  .title-paket-belajar-supercamp-lps {
+    font-size: 25px;
+    font-weight: 700;
+  }
+  .super-parent-paket-belajar-supercamp-lps {
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+  .parent-mob-swiper {
+    display: block;
+  }
+}

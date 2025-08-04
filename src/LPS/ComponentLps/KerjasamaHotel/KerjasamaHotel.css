@@ -1,0 +1,51 @@
+.title-kerjasama-hotel {
+    text-align: center;
+    font-weight: 800;
+    font-size: 30px;
+}
+.parent-logo-kerjasama-hotel {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.mm-ugm {
+    width: 13%;
+}
+.box-kerjasama-hotel-lps {
+    background-color: white;
+    /* box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
+    width: 70%;
+    border-radius: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.super-parent-box-kerjasama-hotel-lps {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+/* RESPONSIVE */
+@media only screen and (min-width: 320px) and (max-width: 896px) {
+    .super-parent-box-kerjasama-hotel-lps {
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+    .box-kerjasama-hotel-lps {
+        width: 100%;
+        border-radius: 5px;
+    }
+    .title-kerjasama-hotel {
+        font-size: 18px;
+        font-weight: 700;
+    }
+    .mm-ugm {
+        width: 30%;
+    }
+    .parent-logo-kerjasama-hotel {
+        gap: 10px;
+        margin-top: 10px;
+    }
+}

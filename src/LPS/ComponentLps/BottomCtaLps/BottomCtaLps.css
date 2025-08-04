@@ -1,0 +1,88 @@
+.box-cta-bottom {
+  background-image: url("/src/assets/Supercamp/target_belajar/BG_target\ pembelajaran_mob.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  color: white;
+  margin-top: 100px;
+}
+.parent-button-cta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top: 50px;
+  padding-left: 13%;
+  padding-right: 13%;
+}
+.child-cta-bottom-lps {
+    background-color: rgba(240, 111, 6, 0.404);
+    padding: 3%;
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+.button-cta-bottom-lps {
+    background-color: #005ac9;
+    margin-top: 30px;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid transparent;
+    font-family: "Poppins", serif;
+    font-weight: 600;
+    border-radius: 100px;
+    color: white;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.title-cta-bottom-lps {
+    font-weight: 800;
+    font-size: 30px;
+}
+.desk-cta-bottom-lps {
+    font-size: 18px;
+    font-weight: 500;
+}
+.title-cs-lps {
+    font-size: 20px;
+}
+.parent-btn-call-chat {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* RESPONSIVE */
+@media only screen and (min-width: 320px) and (max-width: 896px) {
+    .parent-button-cta {
+        flex-wrap: wrap;
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+    .child-cta-bottom-lps {
+        width: 100%;
+        border-radius: 10px;
+    }
+    .button-cta-bottom-lps {
+        width: 100%;
+        padding: 8px;
+        width: 50%;
+        font-size: 12px;
+        font-weight: 500;
+    }
+    .title-cta-bottom-lps {
+        font-size: 25px;
+    }
+    .desk-cta-bottom-lps {
+        font-size: 15px;
+    }
+    .title-cs-lps {
+        font-size: 20px;
+    }
+}

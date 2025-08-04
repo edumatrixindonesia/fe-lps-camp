@@ -1,0 +1,22 @@
+.parent-all-tutor-lps {
+    background-image: url("/src/assets/Supercamp/fasilitas_sc/bg_Fasilitas.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 150px;
+    padding-top: 5%;
+}
+.text-all-tutor-lps {
+    text-align: center;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media only screen and (min-width: 320px) and (max-width: 896px) {
+    .parent-all-tutor-lps {
+        margin-top: 50px;
+    }
+    .text-all-tutor-lps {
+        font-size: 20px;
+        margin-bottom: -15px;
+    }
+}
