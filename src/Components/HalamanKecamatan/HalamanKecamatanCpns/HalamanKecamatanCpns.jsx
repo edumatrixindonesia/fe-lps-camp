@@ -66,7 +66,8 @@ const HalamanKecamatanCpns = ({ setProgress }) => {
           Bimbel dan Les Privat CPNS & PPPK di {`${kecamatan.kecamatan}`} - SKD, SKB, TWK, TIU,
           TKP Terbaik #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-cpns-dan-pppk/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-cpns-dan-pppk/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

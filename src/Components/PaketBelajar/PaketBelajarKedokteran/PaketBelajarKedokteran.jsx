@@ -14,7 +14,7 @@ const PaketBelajarKedokteran = () => {
             <div className="title-paket-snbt">
               <h3>BIMBEL INTENSIF</h3>
               <h4 className="text-subtitle-prog-unggulan">Layanan yang didapatkan</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Program%20Intensif,%20Bimbel%20Masuk%20Kedokteran%202026.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Program%20Intensif,%20Bimbel%20Masuk%20Kedokteran%202026.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PROGRAM</button>
               </a>
             </div>
@@ -41,7 +41,7 @@ const PaketBelajarKedokteran = () => {
             <div className="title-paket-snbt">
               <h3>SUPERCAMP KARANTINA</h3>
               <h4 className="text-subtitle-prog-unggulan">Layanan yang didapatkan</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Program%20Supercamp%20Kedokteran,%20Bimbel%20Masuk%20Kedokteran%202026.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Program%20Supercamp%20Kedokteran,%20Bimbel%20Masuk%20Kedokteran%202026.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PROGRAM</button>
               </a>
             </div>
@@ -80,7 +80,7 @@ const PaketBelajarKedokteran = () => {
             <div className="title-paket-snbt">
               <h3>PRIVAT MASUK KEDOKTERAN</h3>
               <h4 className="text-subtitle-prog-unggulan">Layanan yang didapatkan</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Program%20Privat%20Kedokteran,%20Bimbel%20Masuk%20Kedokteran%202026.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Program%20Privat%20Kedokteran,%20Bimbel%20Masuk%20Kedokteran%202026.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PROGRAM</button>
               </a>
             </div>

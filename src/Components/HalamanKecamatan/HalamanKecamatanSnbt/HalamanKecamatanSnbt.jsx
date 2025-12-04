@@ -77,7 +77,8 @@ const HalamanKecamatanSnbt = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-snbt/kecamatan/${kecamatan.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-snbt/kecamatan/${kecamatan.slug}`}
         />
       </Helmet>
       <Navbar />

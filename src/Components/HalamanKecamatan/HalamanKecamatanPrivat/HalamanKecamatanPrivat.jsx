@@ -65,7 +65,8 @@ const HalamanKecamatanPrivat = ({ setProgress }) => {
           Tempat Bimbel Privat TK - SD - SMP - SMA & Mahasiswa di{" "}
           {`${kecamatan.kecamatan}`} #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-privat-tk-sd-smp-sma-mahasiswa/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-privat-tk-sd-smp-sma-mahasiswa/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

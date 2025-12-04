@@ -78,7 +78,8 @@ const HalamankotaBumn = ({ setProgress }) => {
           Bimbel Privat BUMN di {`${kotabumn.kota}`} Terbaik #1 -
           Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-seleksi-bumn-di/${kotabumn.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-seleksi-bumn-di/${kotabumn.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kota">

@@ -73,7 +73,8 @@ const Halamankecamatan = ({setProgress}) => {
           SNBT, SIMAK UI, UM PTN & CBT UGM - Bimbel di{" "}
           {`${kecamatan.kecamatan}`} Terbaik dan Berkualitas #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/les-privat-di/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/les-privat-di/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

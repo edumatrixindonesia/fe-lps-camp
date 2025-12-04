@@ -32,7 +32,8 @@ const Produk = ({setProgress}) => {
           Jual Modul dan Paket Tryout UTBK SNBT, SIMAK UI, CBT UGM, TNI-POLRI,
           Sekolah Kedinasan & OSN SD-SMP-SMA
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/produk" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/produk" />
       </Helmet>
       <Navbar />
       <div className="container-produk">

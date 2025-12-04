@@ -40,7 +40,8 @@ const HomepageLps = () => {
         <title>
           Les Privat & Supercamp UTBK SNBT Undip Unair Unpad UB Udayana Simak UI CBT UGM & UM PTN Online & Guru Datang ke Rumah
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/" />
       </Helmet>
       <NavbarLps />
       <JumbotronLps />

@@ -78,7 +78,8 @@ const HalamankotaCpns = ({ setProgress }) => {
           Les Privat CPNS & PPPK di {`${kotacpns.kota}`} - SKD, SKB, TWK, TIU, TKP
           Terbaik #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-cpns-dan-pppk-di/${kotacpns.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-cpns-dan-pppk-di/${kotacpns.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kota">

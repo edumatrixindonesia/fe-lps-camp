@@ -71,7 +71,8 @@ const HalamanKabKedokteran = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbingan-masuk-kedokteran/${kabupaten.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbingan-masuk-kedokteran/${kabupaten.slug}`}
         />
       </Helmet>
       <NavbarLps />

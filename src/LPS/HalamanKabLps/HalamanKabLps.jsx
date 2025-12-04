@@ -73,7 +73,8 @@ const HalamanKabLps = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/les-privat-supercamp-utbk-snbt/${kabupaten.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/les-privat-supercamp-utbk-snbt/${kabupaten.slug}`}
         />
       </Helmet>
       <NavbarLps />

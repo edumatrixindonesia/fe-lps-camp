@@ -39,7 +39,8 @@ const HalamanPtn = () => {
           PTN Undip Unair Unpad UB Udayana Simak UI CBT UGM & UM PTN Online
           & Guru Datang ke Rumah
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/bimbel-masuk-ptn" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/bimbel-masuk-ptn" />
       </Helmet>
       <NavbarLps />
       <JumbotronLps />

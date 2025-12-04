@@ -79,7 +79,8 @@ const HalamanKabupatenKedokteran = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-masuk-kedokteran/kabupaten/${kabupaten.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-masuk-kedokteran/kabupaten/${kabupaten.slug}`}
         />
       </Helmet>
       <Navbar />

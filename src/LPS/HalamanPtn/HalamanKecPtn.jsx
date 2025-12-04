@@ -72,7 +72,8 @@ const HalamanKecPtn = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbingan-masuk-ptn/${kecamatan.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbingan-masuk-ptn/${kecamatan.slug}`}
         />
       </Helmet>
       <NavbarLps />

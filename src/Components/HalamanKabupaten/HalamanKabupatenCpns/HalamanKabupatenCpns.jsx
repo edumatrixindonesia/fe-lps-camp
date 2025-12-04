@@ -73,7 +73,8 @@ const HalamankabupatenCpns = ({ setProgress }) => {
           Tempat Bimbel CPNS & PPPK di {`${kabupaten.kota_kabupaten}`} - SKD, SKB, TWK,
           TIU, TKP Terbaik #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-cpns-dan-pppk/kabupaten/${kabupaten.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-cpns-dan-pppk/kabupaten/${kabupaten.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

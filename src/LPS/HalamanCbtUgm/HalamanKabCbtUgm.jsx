@@ -71,7 +71,8 @@ const HalamanKabCbtUgm = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-privat-cbt-ugm/${kabupaten.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-privat-cbt-ugm/${kabupaten.slug}`}
         />
       </Helmet>
       <NavbarLps />

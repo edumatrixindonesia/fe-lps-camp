@@ -72,7 +72,8 @@ const HalamanKecSimakUi = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbingan-simak-ui/${kecamatan.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbingan-simak-ui/${kecamatan.slug}`}
         />
       </Helmet>
       <NavbarLps />

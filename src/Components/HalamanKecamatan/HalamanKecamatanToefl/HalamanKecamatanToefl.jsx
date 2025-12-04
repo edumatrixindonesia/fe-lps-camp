@@ -77,7 +77,8 @@ const HalamanKecamatanToefl = ({ setProgress }) => {
           Bimbel Privat TOEFL, TOEIC, IELTS, and English Conversation
           Lessons in {`${kecamatan.kecamatan}`} #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-toefl-toeic-ielts-dan-english-conversation/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-toefl-toeic-ielts-dan-english-conversation/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <NavbarIgcse />
       <div className="container-halaman-kabupaten">

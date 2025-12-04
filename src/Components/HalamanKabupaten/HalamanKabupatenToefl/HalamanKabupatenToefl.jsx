@@ -83,7 +83,8 @@ const HalamankabupatenToefl = ({ setProgress }) => {
           Les Privat TOEFL, TOEIC, IELTS, and English Conversation
           Lessons in {`${kabupaten.kota_kabupaten}`} #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-toefl-toeic-ielts-dan-english-conversation/kabupaten/${kabupaten.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-toefl-toeic-ielts-dan-english-conversation/kabupaten/${kabupaten.slug}`} />
       </Helmet>
       <NavbarIgcse />
       <div className="container-halaman-kabupaten">

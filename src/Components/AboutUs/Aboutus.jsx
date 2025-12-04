@@ -41,7 +41,8 @@ const Aboutus = ({setProgress}) => {
       <Helmet>
         <meta charSet="utf-8" />
         <title>Tentang Kami - #1 Les Privat SBMPTN</title>
-        <link rel="canonical" href="https://leskedokteran.com/tentang-kami" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/tentang-kami" />
       </Helmet>
       <Navbar />
       <div className="container-aboutus">
@@ -56,7 +57,7 @@ const Aboutus = ({setProgress}) => {
                 IPB Unpad dan Perguruan Tinggi Negeri Favorit serta Sekolah
                 Tinggi Kedinasan.
                 <br />
-                <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
+                <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
                   <button className="btn-about">JOIN US</button>
                 </a>
               </p>

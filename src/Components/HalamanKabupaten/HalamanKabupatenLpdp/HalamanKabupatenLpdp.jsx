@@ -69,7 +69,8 @@ const HalamankabupatenLpdp = ({ setProgress }) => {
           Tempat Bimbel Persiapan Seleksi Beasiswa LPDP di Kabupaten{" "}
           {`${kabupaten.kota_kabupaten}`} #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-persiapan-seleksi-lpdp/kabupaten/${kabupaten.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-persiapan-seleksi-lpdp/kabupaten/${kabupaten.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

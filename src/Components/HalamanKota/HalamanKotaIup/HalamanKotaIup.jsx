@@ -80,7 +80,8 @@ const HalamankotaIup = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-iup-kki-di/${kotaiup.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-iup-kki-di/${kotaiup.slug}`}
         />
       </Helmet>
       <Navbar />

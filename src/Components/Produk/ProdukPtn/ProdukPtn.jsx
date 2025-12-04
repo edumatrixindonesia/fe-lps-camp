@@ -30,7 +30,8 @@ const ProdukPtn = () => {
               </div>
               <a
                 className="btn-pesan-produk-sekarang"
-                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20pesan%20Modul%20UTBK%20SNBT%0a*Seperti%20Berikut%20:*%0ahttps://leskedokteran.com/static/media/modul_utbk_snbt.3bee47450aba40a0a2cd.png%0aApakah%20masih%20tersedia?"
+                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20pesan%20Modul%20UTBK%20SNBT%0a*Seperti%20Berikut%20:*%0a
+https://bimbelptn.lesprivatmasukptn.com/static/media/modul_utbk_snbt.3bee47450aba40a0a2cd.png%0aApakah%20masih%20tersedia?"
               >
                 <FontAwesomeIcon
                   className="icon-keranjang-produk"
@@ -54,7 +55,8 @@ const ProdukPtn = () => {
               </div>
               <a
                 className="btn-pesan-produk-sekarang"
-                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20pesan%20Modul%20Pengayaan%20UTBK%20SNBT%0a*Seperti%20Berikut%20:*%0ahttps://leskedokteran.com/static/media/modul_pengayaan_utbk_snbt.bb0a2b9c83a9552b4015.png%0aApakah%20masih%20tersedia?"
+                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20pesan%20Modul%20Pengayaan%20UTBK%20SNBT%0a*Seperti%20Berikut%20:*%0a
+https://bimbelptn.lesprivatmasukptn.com/static/media/modul_pengayaan_utbk_snbt.bb0a2b9c83a9552b4015.png%0aApakah%20masih%20tersedia?"
               >
                 <FontAwesomeIcon className="icon-keranjang-produk" icon={faCartShopping} />
                 Pesan Sekarang
@@ -75,7 +77,8 @@ const ProdukPtn = () => {
               </div>
               <a
                 className="btn-pesan-produk-sekarang"
-                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20pesan%20Modul%20SIMAK%20UI%0a*Seperti%20Berikut%20:*%0ahttps://leskedokteran.com/static/media/modul_simak_ui.4f9363d0646c2b7a04ef.png%0aApakah%20masih%20tersedia?"
+                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20pesan%20Modul%20SIMAK%20UI%0a*Seperti%20Berikut%20:*%0a
+https://bimbelptn.lesprivatmasukptn.com/static/media/modul_simak_ui.4f9363d0646c2b7a04ef.png%0aApakah%20masih%20tersedia?"
               >
                 <FontAwesomeIcon
                   className="icon-keranjang-produk"
@@ -99,7 +102,8 @@ const ProdukPtn = () => {
               </div>
               <a
                 className="btn-pesan-produk-sekarang"
-                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20pesan%20Recording%20Live%20Class%20UTBK%20SNBT%0a*Seperti%20Berikut%20:*%0ahttps://leskedokteran.com/static/media/recording_snbt.7ff7cea00cfb51829a74.png%0aApakah%20masih%20tersedia?"
+                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20pesan%20Recording%20Live%20Class%20UTBK%20SNBT%0a*Seperti%20Berikut%20:*%0a
+https://bimbelptn.lesprivatmasukptn.com/static/media/recording_snbt.7ff7cea00cfb51829a74.png%0aApakah%20masih%20tersedia?"
               >
                 <FontAwesomeIcon
                   className="icon-keranjang-produk"
@@ -123,7 +127,8 @@ const ProdukPtn = () => {
               </div>
               <a
                 className="btn-pesan-produk-sekarang"
-                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20pesan%20Recording%20Live%20Class%20CBT%20UGM%0a*Seperti%20Berikut%20:*%0ahttps://leskedokteran.com/static/media/recording_cbt_ugm.f6d53d18bb852843e520.png%0aApakah%20masih%20tersedia?"
+                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20pesan%20Recording%20Live%20Class%20CBT%20UGM%0a*Seperti%20Berikut%20:*%0a
+https://bimbelptn.lesprivatmasukptn.com/static/media/recording_cbt_ugm.f6d53d18bb852843e520.png%0aApakah%20masih%20tersedia?"
               >
                 <FontAwesomeIcon
                   className="icon-keranjang-produk"

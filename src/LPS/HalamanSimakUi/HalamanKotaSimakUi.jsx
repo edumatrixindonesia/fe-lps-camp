@@ -72,7 +72,8 @@ const HalamanKotaSimakUi = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-simak-ui/${kota.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-simak-ui/${kota.slug}`}
         />
       </Helmet>
       <NavbarLps />

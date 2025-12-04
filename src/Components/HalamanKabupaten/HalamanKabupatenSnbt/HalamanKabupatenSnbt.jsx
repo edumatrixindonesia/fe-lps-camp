@@ -82,7 +82,8 @@ const HalamankabupatenSnbt = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-snbt/kabupaten/${kabupaten.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-snbt/kabupaten/${kabupaten.slug}`}
         />
       </Helmet>
       <Navbar />

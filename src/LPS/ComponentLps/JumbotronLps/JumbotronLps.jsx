@@ -43,7 +43,7 @@ const JumbotronLps = () => {
             </a>
             <a
               className="btn-konsul-proposal-2"
-              href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://leskedokteran.com,%20saya%20ingin%20tahu%20mengenai%20Program%20Supercamp%20Matrix%2C%20Bimbel%20Persiapan%20Masuk%20PTN.%20Bagaimana%20penjelasan%20detail%20programnya%3F"
+              href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20tahu%20mengenai%20Program%20Supercamp%20Matrix%2C%20Bimbel%20Persiapan%20Masuk%20PTN.%20Bagaimana%20penjelasan%20detail%20programnya%3F"
             >
               <span class="material-symbols-outlined">picture_as_pdf</span>
               Request Proposal
@@ -52,11 +52,11 @@ const JumbotronLps = () => {
         </div>
         {/* <img src={fillJumbotronSecond} alt="Les Privat Masuk Kedokteran" className="img-second-jumbtron" /> */}
         <div className="parent-logo-sc-lps">
-          <img
+          {/* <img
             src={logoScLps}
             alt="Bimbel Masuk PTN Favorit"
             className="logo-supercamp-lps"
-          />
+          /> */}
         </div>
         <div className="parent-text-fill-jumbotron-lps">
           <h2 className="title-fill-jumbotron">SUPERCAMP MATRIX 2026</h2>
@@ -70,11 +70,11 @@ const JumbotronLps = () => {
         </div>
 
         <div className="parent-logo-sc-lps">
-          <img
+          {/* <img
             src={logoIntensive}
             alt="Bimbel Masuk PTN Favorit"
             className="logo-supercamp-lps"
-          />
+          /> */}
         </div>
         <div className="parent-text-fill-jumbotron-lps-intensive">
           <h2 className="title-fill-jumbotron">

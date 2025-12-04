@@ -69,7 +69,8 @@ const HalamanKecamatanIup = ({ setProgress }) => {
           IUP ITB, IUP UNAIR, SIMAK KKI UI, UTBK SNBT Terbaik #1 - Edumatrix
           Indonesia
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-iup-kki/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-iup-kki/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

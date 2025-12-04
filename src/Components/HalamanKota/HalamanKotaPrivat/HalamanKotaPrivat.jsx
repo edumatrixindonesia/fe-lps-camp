@@ -69,7 +69,8 @@ const HalamankotaPrivat = ({ setProgress }) => {
           Les Privat TK - SD - SMP - SMA & Mahasiswa di{" "}
           {`${kotaprivat.kota}`} #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-privat-tk-sd-smp-sma-mahasiswa-di/${kotaprivat.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-privat-tk-sd-smp-sma-mahasiswa-di/${kotaprivat.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kota">

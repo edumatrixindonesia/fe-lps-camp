@@ -83,7 +83,8 @@ const Halamanprogramsnbt = () => {
         <title>
           Bimbel {`${program.kelassnbt}`} #1 Terbaik - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/bimbel-snbt-terbaik" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/bimbel-snbt-terbaik" />
       </Helmet>
       <Navbar />
       <div className="container-halaman-program">

@@ -46,7 +46,8 @@ const Homepage = ({setProgress}) => {
           Les Privat & Bimbel UTBK SNBT Terbaik di Indonesia - Edumatrix
           Indonesia
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/" />
       </Helmet>
       {/* <PreLoader /> */}
       <TopPromo />

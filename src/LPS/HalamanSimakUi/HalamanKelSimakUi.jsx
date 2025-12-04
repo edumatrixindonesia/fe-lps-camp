@@ -70,7 +70,8 @@ const HalamanKelSimakUi = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/guru-les-privat-simak-ui/${kelurahan.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/guru-les-privat-simak-ui/${kelurahan.slug}`}
         />
       </Helmet>
       <NavbarLps />

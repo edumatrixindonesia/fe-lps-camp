@@ -85,7 +85,8 @@ const HalamanProgramperkota = ({setProgress}) => {
           Les Privat {`${program.name}`} - Bimbel {`${program.name}`} di{" "}
           {`${kota.kota}`} Terbaik - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/les-privat/program/${program.slug}/kota/${kota.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/les-privat/program/${program.slug}/kota/${kota.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-program">

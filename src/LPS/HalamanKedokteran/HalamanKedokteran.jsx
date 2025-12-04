@@ -41,7 +41,8 @@ const HalamanKedokteran = () => {
           Bimbel Masuk Kedokteran Program Belajar Fokus Kedokteran UI UGM IPB
           Undip Unair Unpad UB Udayana dan PTN Favorit
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/bimbel-masuk-kedokteran" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/bimbel-masuk-kedokteran" />
       </Helmet>
       <NavbarLps />
       <JumbotronLps />

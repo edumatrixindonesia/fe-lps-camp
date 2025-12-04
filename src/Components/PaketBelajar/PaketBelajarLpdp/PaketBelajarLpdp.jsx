@@ -64,7 +64,7 @@ const PaketBelajarLpdp = () => {
               <FontAwesomeIcon className="icon-paket-snbt" icon={faCheck} />{" "}
               Recording sesi belajar
             </p>
-            <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20Daftar%20Paket%20Priority%20Bimbel%20LPDP.%20Bagaimana%20penjelasan%20detail%20programnya%3F">
+            <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20Daftar%20Paket%20Priority%20Bimbel%20LPDP.%20Bagaimana%20penjelasan%20detail%20programnya%3F">
               <button className="btn-paket-snbt">PILIH PROGRAM</button>
             </a>
           </div>
@@ -124,7 +124,7 @@ const PaketBelajarLpdp = () => {
               <FontAwesomeIcon className="icon-paket-snbt" icon={faCheck} />{" "}
               Recording sesi belajar
             </p>
-            <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20Daftar%20Paket%20Deluxe%20Bimbel%20LPDP.%20Bagaimana%20penjelasan%20detail%20programnya%3F">
+            <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20Daftar%20Paket%20Deluxe%20Bimbel%20LPDP.%20Bagaimana%20penjelasan%20detail%20programnya%3F">
               <button className="btn-paket-snbt">PILIH PROGRAM</button>
             </a>
           </div>

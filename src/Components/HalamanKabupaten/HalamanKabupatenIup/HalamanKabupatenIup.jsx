@@ -75,7 +75,8 @@ const HalamankabupatenIup = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-iup-kki-kabupaten/${kabupaten.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-iup-kki-kabupaten/${kabupaten.slug}`}
         />
       </Helmet>
       <Navbar />

@@ -10,13 +10,13 @@ const Voucer = () => {
         Jangan lupa tukarkan kode voucher dan dapatkan diskon menarik
       </p>
       <div className="parent-btn">
-        <a className="btn-klaim-voucher" href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Apakah%20Voucher%20Bimbel%20Masih%20Tersedia?">
+        <a className="btn-klaim-voucher" href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Apakah%20Voucher%20Bimbel%20Masih%20Tersedia?">
           <button className="btn-klaim-voucher">
             <img className="icon-klaim-voucher" src={klaimVoucher} alt="Bimbel Berkualitas" />{" "}
             KLAIM VOUCHERMU DISINI
           </button>
         </a>
-        <a className="btn-dapatkan-diskon" href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Apakah%20Diskon%20Bimbel%20Masih%20Tersedia?">
+        <a className="btn-dapatkan-diskon" href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Apakah%20Diskon%20Bimbel%20Masih%20Tersedia?">
         <button className="btn-dapatkan-diskon">
           <img className="icon-dapatkan-diskon" src={dapatkanDiskon} alt="Bimbel Berkualitas" />
           DAPATKAN DISKON MENARIK DISINI

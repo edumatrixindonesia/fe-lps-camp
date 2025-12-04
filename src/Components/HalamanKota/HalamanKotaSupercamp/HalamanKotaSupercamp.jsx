@@ -81,7 +81,8 @@ const HalamankotaSupercamp = ({ setProgress }) => {
           Les Privat Kedokteran & UTBK SNBT di {`${kotasnbt.kota}`} - UI, UGM,
           Undip, Unair, Unpad, UB, Udayana Terbaik #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-supercamp-edumatrix-di/${kotasnbt.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-supercamp-edumatrix-di/${kotasnbt.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kota">

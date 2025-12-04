@@ -71,7 +71,8 @@ const HalamankabupatenPrivat = ({ setProgress }) => {
           Bimbel Privat TK - SD - SMP - SMA & Mahasiswa di Kabupaten{" "}
           {`${kabupaten.kota_kabupaten}`} #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-privat-tk-sd-smp-sma-mahasiswa/kabupaten/${kabupaten.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-privat-tk-sd-smp-sma-mahasiswa/kabupaten/${kabupaten.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

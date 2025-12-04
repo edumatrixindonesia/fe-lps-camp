@@ -65,7 +65,8 @@ const HalamanKecamatanKsn = ({ setProgress }) => {
           Bimbel OSN dan KSN di {`${kecamatan.kecamatan}`} -
           SD, SMP, SMA Terbaik #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/pelatihan-osn-ksn/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/pelatihan-osn-ksn/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

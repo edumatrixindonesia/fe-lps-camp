@@ -73,7 +73,8 @@ const Halamankabupaten = ({ setProgress }) => {
           SNBT, SIMAK UI, UM PTN & CBT UGM - Bimbel di{" "}
           {`${kabupaten.kota_kabupaten}`} Berkualitas #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/les-privat-di/${kabupaten.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/les-privat-di/${kabupaten.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

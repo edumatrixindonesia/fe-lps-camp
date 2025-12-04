@@ -36,7 +36,7 @@ const BestProgramLpdp = () => {
             <div className="box-best-program">
               {program.map((item, index) => (
                 <div className="card-best-program" key={index}>
-                  <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
+                  <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
                     <img
                       className="best-program-img"
                       src={

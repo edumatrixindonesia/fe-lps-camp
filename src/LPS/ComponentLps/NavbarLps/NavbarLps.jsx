@@ -26,7 +26,7 @@ const NavbarLps = () => {
             <a
             // onClick={() => goToRegistrasi()}
             href="/registrasi"
-              // href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20Supercamp%20Kedokteran%20UTBK%20SNBT"
+              // href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20Supercamp%20Kedokteran%20UTBK%20SNBT"
               className="button-daftar-sekarang-lps"
             >
               Daftar Sekarang

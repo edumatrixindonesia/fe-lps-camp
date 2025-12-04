@@ -25,7 +25,8 @@ const ProdukTni = () => {
               </div>
               <a
                 className="btn-pesan-produk-sekarang"
-                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20pesan%20Modul%20Lolos%20POLRI%0a*Seperti%20Berikut%20:*%0ahttps://leskedokteran.com/static/media/modul_polri.ded6a1d545a3d3c5e82d.png%0aApakah%20masih%20tersedia?"
+                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20pesan%20Modul%20Lolos%20POLRI%0a*Seperti%20Berikut%20:*%0a
+https://bimbelptn.lesprivatmasukptn.com/static/media/modul_polri.ded6a1d545a3d3c5e82d.png%0aApakah%20masih%20tersedia?"
               >
                 <FontAwesomeIcon className="icon-keranjang-produk" icon={faCartShopping} />
                 Pesan Sekarang
@@ -47,7 +48,8 @@ const ProdukTni = () => {
               </div>
               <a
                 className="btn-pesan-produk-sekarang"
-                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20pesan%20Modul%20Lolos%20TNI%0a*Seperti%20Berikut%20:*%0ahttps://leskedokteran.com/static/media/modul_tni.0bc5736da92d23003744.png%0aApakah%20masih%20tersedia?"
+                href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20pesan%20Modul%20Lolos%20TNI%0a*Seperti%20Berikut%20:*%0a
+https://bimbelptn.lesprivatmasukptn.com/static/media/modul_tni.0bc5736da92d23003744.png%0aApakah%20masih%20tersedia?"
               >
                 <FontAwesomeIcon className="icon-keranjang-produk" icon={faCartShopping} />
                 Pesan Sekarang

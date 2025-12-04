@@ -72,7 +72,8 @@ const HalamanKecIupUgm = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-les-privat-iup-ugm/${kecamatan.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-les-privat-iup-ugm/${kecamatan.slug}`}
         />
       </Helmet>
       <NavbarLps />

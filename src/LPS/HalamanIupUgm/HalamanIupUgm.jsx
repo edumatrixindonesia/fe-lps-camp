@@ -39,7 +39,8 @@ const HalamanIupUgm = () => {
         <title>
           Bimbel IUP UGM Terbaik Intensif Privat IUP UGM FK dan Non FK
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/bimbel-iup-ugm" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/bimbel-iup-ugm" />
       </Helmet>
       <NavbarLps />
       <JumbotronLps />

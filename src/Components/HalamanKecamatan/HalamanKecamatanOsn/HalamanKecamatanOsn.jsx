@@ -67,7 +67,8 @@ const HalamanKecamatanOsn = ({ setProgress }) => {
           {`${kecamatan.kecamatan}`} - SD, SMP, SMA Terbaik #1 - Edumatrix
           Indonesia
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-osn/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-osn/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

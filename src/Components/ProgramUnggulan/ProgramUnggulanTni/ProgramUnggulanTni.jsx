@@ -13,7 +13,7 @@ const ProgramUnggulanTni = () => {
             <div className="title-program">
               <h3>PAKET AKURASI</h3>
               <h4 className="text-subtitle-prog-unggulan">Sukses Lolos TNI - Polri & Sekolah Kedinasan</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
                 <button className="btn-program-unggulan-tni">
                   PILIH PAKET
                 </button>
@@ -102,7 +102,7 @@ const ProgramUnggulanTni = () => {
             <div className="title-program">
               <h3>PAKET KOMANDO TRAINING CAMP</h3>
               <h4 className="text-subtitle-prog-unggulan">Sukses Lolos TNI - Polri & Sekolah Kedinasan</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
                 <button className="btn-program-unggulan-tni">
                   PILIH PAKET
                 </button>
@@ -191,7 +191,7 @@ const ProgramUnggulanTni = () => {
             <div className="title-program">
               <h3>PAKET PRESISI</h3>
               <h4>Sukses Lolos TNI - Polri & Sekolah Kedinasan</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
                 <button className="btn-program-unggulan-tni">
                   PILIH PAKET
                 </button>

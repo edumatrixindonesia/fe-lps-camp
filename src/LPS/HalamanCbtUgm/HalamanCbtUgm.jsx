@@ -39,7 +39,8 @@ const HalamanCbtUgm = () => {
         <title>
           Bimbel UM UGM CBT Terbaik Bimbel Privat Intensif Masuk UGM
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/bimbel-cbt-ugm" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/bimbel-cbt-ugm" />
       </Helmet>
       <NavbarLps />
       <JumbotronLps />

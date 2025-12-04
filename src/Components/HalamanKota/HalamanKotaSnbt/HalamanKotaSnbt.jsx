@@ -83,7 +83,8 @@ const HalamankotaSnbt = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-snbt-terbaik-di/${kotasnbt.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-snbt-terbaik-di/${kotasnbt.slug}`}
         />
       </Helmet>
       <Navbar />

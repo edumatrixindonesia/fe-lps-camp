@@ -72,7 +72,8 @@ const Halamanmapel = ({setProgress}) => {
           Les Privat {`${mapel.name}`} - Bimbel {`${mapel.name}`} Terbaik #1 -
           Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/les-privat/mata-pelajaran/${mapel.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/les-privat/mata-pelajaran/${mapel.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-program">

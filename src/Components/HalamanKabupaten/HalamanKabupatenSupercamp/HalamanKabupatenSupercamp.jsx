@@ -80,7 +80,8 @@ const HalamankabupatenSupercamp = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-supercamp-edumatrix/kabupaten/${kabupaten.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-supercamp-edumatrix/kabupaten/${kabupaten.slug}`}
         />
       </Helmet>
       <Navbar />

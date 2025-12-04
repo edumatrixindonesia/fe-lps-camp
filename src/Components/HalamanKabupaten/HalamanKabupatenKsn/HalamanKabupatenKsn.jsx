@@ -71,7 +71,8 @@ const HalamanKabupatenKsn = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/pelatihan-osn-ksn/kabupaten/${kabupaten.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/pelatihan-osn-ksn/kabupaten/${kabupaten.slug}`}
         />
       </Helmet>
       <Navbar />

@@ -68,7 +68,8 @@ const HalamanKelPtn = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/guru-bimbel-masuk-ptn/${kelurahan.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/guru-bimbel-masuk-ptn/${kelurahan.slug}`}
         />
       </Helmet>
       <NavbarLps />

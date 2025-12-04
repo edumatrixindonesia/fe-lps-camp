@@ -207,14 +207,14 @@ const Footer = () => {
               </p>
               <a
                 className="bawah-call-to-action-button button"
-                href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20Supercamp%20UTBK%20SNBT"
+                href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20Supercamp%20UTBK%20SNBT"
                 target="_self"
               >
                 {" "}
                 <strong>Hubungi Kami</strong>
               </a>
             </div>
-            <a href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20Supercamp%20Kedokteran%20UTBK%20SNBT">
+            <a href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20Supercamp%20Kedokteran%20UTBK%20SNBT">
               <img className="cta-wa-footer" src={imgCtaFooter} alt="Bimbel Masuk UGM" />
             </a>
             {/* <div className="bawah-call-to-action">

@@ -74,7 +74,8 @@ const HalamanKecamatanSupercamp = ({ setProgress }) => {
           UI, UGM, Undip, Unair, Unpad, UB, Udayana Terbaik #1 - Edumatrix
           Indonesia
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-supercamp-edumatrix/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-supercamp-edumatrix/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

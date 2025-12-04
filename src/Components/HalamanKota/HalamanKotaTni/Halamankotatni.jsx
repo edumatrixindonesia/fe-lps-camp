@@ -76,7 +76,8 @@ const Halamankotatni = ({ setProgress }) => {
           Bimbel Akpol Akademi TNI Bintara TNI - Polri & Sekolah Kedinasan di{" "}
           {`${kotatni.kotatni}`} #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-tni-polri-dan-sekolah-kedinasan-di/${kotatni.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-tni-polri-dan-sekolah-kedinasan-di/${kotatni.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kota">

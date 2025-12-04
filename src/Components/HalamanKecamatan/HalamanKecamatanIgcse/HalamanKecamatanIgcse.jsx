@@ -76,7 +76,8 @@ const HalamanKecamatanIgcse = ({ setProgress }) => {
           IGCSE, O Level, A Level & IB Tutor in {`${kecamatan.kecamatan}`} #1 -
           Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-igcse-dan-ibtutor/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-igcse-dan-ibtutor/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <NavbarIgcse />
       <div className="container-halaman-kabupaten">

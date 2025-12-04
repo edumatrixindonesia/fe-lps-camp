@@ -99,7 +99,8 @@ const Halamanprogram = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/les-privat/program/${program.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/les-privat/program/${program.slug}`}
         />
       </Helmet>
       <Navbar />

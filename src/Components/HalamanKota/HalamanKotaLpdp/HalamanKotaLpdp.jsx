@@ -72,7 +72,8 @@ const HalamankotaLpdp = ({setProgress}) => {
           Bimbel LPDP di {`${kotalpdp.kota}`} Terbaik{" "}
           #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-persiapan-seleksi-lpdp-di/${kotalpdp.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-persiapan-seleksi-lpdp-di/${kotalpdp.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kota">

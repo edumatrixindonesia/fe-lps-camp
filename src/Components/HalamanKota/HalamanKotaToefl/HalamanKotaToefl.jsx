@@ -89,7 +89,8 @@ const HalamankotaToefl = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-toefl-toeic-ielts-dan-english-conversation-di/${kotatoefl.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-toefl-toeic-ielts-dan-english-conversation-di/${kotatoefl.slug}`}
         />
       </Helmet>
       <NavbarIgcse />

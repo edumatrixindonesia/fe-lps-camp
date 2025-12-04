@@ -72,7 +72,8 @@ export const Registrasi = () => {
         Registrasi Siswa Baru • Les Privat & Supercamp UTBK SNBT • Undip Unair Unpad UB Udayana Simak
           UI CBT UGM & UM PTN • Online & Guru Datang ke Rumah
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/registrasi" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/registrasi" />
       </Helmet>
       <NavbarLps />
       <h1 className="supertitle-registrasi">Registrasi Siswa Baru</h1>

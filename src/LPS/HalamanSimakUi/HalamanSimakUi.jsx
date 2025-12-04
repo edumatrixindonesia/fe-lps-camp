@@ -41,7 +41,8 @@ const HalamanSimakUi = () => {
           Bimbel Simak UI Intensif Privat Program Simak UI dan Kelas
           Internasional
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/bimbel-simak-ui" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/bimbel-simak-ui" />
       </Helmet>
       <NavbarLps />
       <JumbotronLps />

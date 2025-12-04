@@ -91,7 +91,8 @@ const HalamankotaIgcse = ({ setProgress }) => {
           IGCSE, O Level, A Level & IB Tutor in {`${kotaigcse.kota}`} #1 -
           Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-igcse-dan-ibtutor-di/${kotaigcse.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-igcse-dan-ibtutor-di/${kotaigcse.slug}`} />
       </Helmet>
       <NavbarIgcse />
       <div className="container-halaman-kota">
@@ -120,7 +121,7 @@ const HalamankotaIgcse = ({ setProgress }) => {
 
           <a
             className="parent-img-modeltanya-program"
-            href="https://wa.me/+6285600422188?text=Hello%20Miss%20Silvi,%20https://leskedokteran.com%20I%20would%20like%20to%20ask%20for%20Private%20IGCSE%20tutoring%20for%20%0aGrade%20:%0aSubject%20:%0aCurriculum%20:%0aRegion:"
+            href="https://wa.me/+6285600422188?text=Hello%20Miss%20Silvi,%20https://bimbelkedokteranindonesia.com%20I%20would%20like%20to%20ask%20for%20Private%20IGCSE%20tutoring%20for%20%0aGrade%20:%0aSubject%20:%0aCurriculum%20:%0aRegion:"
           >
             <img
               className="model-program-kota"

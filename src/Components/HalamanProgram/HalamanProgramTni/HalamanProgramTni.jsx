@@ -82,7 +82,8 @@ const Halamanprogramtni = () => {
         <title>
           Bimbel {`${program.kelastni}`} #1 Terbaik - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href="https://leskedokteran.com/bimbel-tni-polri-dan-sekolah-kedinasan" />
+        <link rel="canonical" href="
+https://bimbelptn.lesprivatmasukptn.com/bimbel-tni-polri-dan-sekolah-kedinasan" />
       </Helmet>
       <Navbar />
       <div className="container-halaman-program">

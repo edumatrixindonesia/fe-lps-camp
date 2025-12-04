@@ -79,7 +79,8 @@ const HalamanKotaKedokteran = ({ setProgress }) => {
           Tempat Bimbel Masuk Kedokteran di {`${kotaKedokteran.kota}`} - FK UI, UGM,
           Undip, Unair, Unpad, UB, Udayana Berkualitas #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-masuk-kedokteran/${kotaKedokteran.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-masuk-kedokteran/${kotaKedokteran.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kota">

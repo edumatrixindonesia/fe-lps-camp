@@ -77,7 +77,8 @@ const HalamankotaOsn = ({ setProgress }) => {
           Bimbel Persiapan Olimpiade Sains Nasional (OSN) di {`${kotaosn.kota}`}{" "}
           - SD, SMP, SMA Terbaik #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-osn-di/${kotaosn.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-osn-di/${kotaosn.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kota">

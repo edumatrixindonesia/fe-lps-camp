@@ -29,7 +29,7 @@ const BestprogramSnbt2 = () => {
             <div className="box-best-program-2">
               {program_2.map((item, index) => (
                 <div className="card-halaman-kota" key={index}>
-                  <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
+                  <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Les Privat SBMPTN.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?">
                   <img
                     className="best-program-img-2"
                     src={"https://apilps.edusmart-indonesia.com/images/" + item.image}
@@ -59,7 +59,7 @@ const BestprogramSnbt2 = () => {
         <div className="box-flex-best-program">
           <a
             className="box-flex-best-program"
-            href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Edumatrix.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?"
+            href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20tanya%20program%20belajar%20yang%20ada%20di%20Edumatrix.%20Apa%20saja%20jenis%20program%20belajar%20dan%20pilihan%20paket%20sesinya?"
           >
             {program_2.map((item, index) => (
               <img

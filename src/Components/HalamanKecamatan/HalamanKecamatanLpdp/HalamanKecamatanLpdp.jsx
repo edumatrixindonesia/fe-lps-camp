@@ -64,7 +64,8 @@ const HalamanKecamatanLpdp = ({ setProgress }) => {
           Les Privat Persiapan Seleksi Beasiswa LPDP di {`${kecamatan.kecamatan}`}{" "}
           #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-persiapan-seleksi-lpdp/kecamatan/${kecamatan.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-persiapan-seleksi-lpdp/kecamatan/${kecamatan.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

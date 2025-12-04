@@ -71,7 +71,8 @@ const HalamanKotaLps = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/bimbel-privat-supercamp-utbk-snbt/${kota.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-privat-supercamp-utbk-snbt/${kota.slug}`}
         />
       </Helmet>
       <NavbarLps />

@@ -74,7 +74,8 @@ const Halamankota = ({ setProgress }) => {
         {/* <!-- Thumbnail Site --> */}
         <meta
           name="msapplication-TileImage"
-          content="https://leskedokteran.com/static/media/rumah_adat.1551a94703cb9fe7e1ec.png"
+          content="
+https://bimbelptn.lesprivatmasukptn.com/static/media/rumah_adat.1551a94703cb9fe7e1ec.png"
         />
 
         <meta property="og:site_name" content="Les Privat SBMPTN" />
@@ -90,7 +91,8 @@ const Halamankota = ({ setProgress }) => {
         <meta
           property="og:image"
           itemprop="image"
-          content="https://leskedokteran.com/static/media/rumah_adat.1551a94703cb9fe7e1ec.png"
+          content="
+https://bimbelptn.lesprivatmasukptn.com/static/media/rumah_adat.1551a94703cb9fe7e1ec.png"
         />
 
         <meta property="og:type" content="website" />
@@ -101,7 +103,8 @@ const Halamankota = ({ setProgress }) => {
 
         <meta
           property="og:url"
-          content="https://leskedokteran.com/"
+          content="
+https://bimbelptn.lesprivatmasukptn.com/"
         />
 
         <title>
@@ -111,7 +114,8 @@ const Halamankota = ({ setProgress }) => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/les-privat-di-kota/${kota.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/les-privat-di-kota/${kota.slug}`}
         />
       </Helmet>
       <Navbar />

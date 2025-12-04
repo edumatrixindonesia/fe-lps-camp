@@ -73,7 +73,8 @@ const HalamanKabIupUgm = () => {
         </title>
         <link
           rel="canonical"
-          href={`https://leskedokteran.com/les-privat-iup-ugm/${kabupaten.slug}`}
+          href={`
+https://bimbelptn.lesprivatmasukptn.com/les-privat-iup-ugm/${kabupaten.slug}`}
         />
       </Helmet>
       <NavbarLps />

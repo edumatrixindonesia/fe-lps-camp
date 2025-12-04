@@ -34,11 +34,11 @@ const Floatingcta = () => {
                 icon={faClose}
               />
             </div>
-            {/* https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://leskedokteran.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT */}
-            {/* https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://leskedokteran.com,%20Saya%20tertarik%20*Assessment%20Gratis*,%20bisa%20dijelaskan%20informasi%20selengkapnya */}
+            {/* https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT */}
+            {/* https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://bimbelkedokteranindonesia.com,%20Saya%20tertarik%20*Assessment%20Gratis*,%20bisa%20dijelaskan%20informasi%20selengkapnya */}
             <ul className="service-list">
               {/* Alfi */}
-              <a href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://leskedokteran.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT">
+              <a href="https://api.whatsapp.com/send?phone=6281311778441&text=Halo%20Kak%20Alfi%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT">
                 <li className="service-item">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/WhatsApp_icon.png/598px-WhatsApp_icon.png?20200503174721"
@@ -58,7 +58,7 @@ const Floatingcta = () => {
               </a>
 
               {/* Nia */}
-              <a href="https://api.whatsapp.com/send?phone=6282258689993&text=Halo%20Kak%20Nia%20https://leskedokteran.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT">
+              <a href="https://api.whatsapp.com/send?phone=6282258689993&text=Halo%20Kak%20Nia%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT">
                 <li className="service-item">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/WhatsApp_icon.png/598px-WhatsApp_icon.png?20200503174721"
@@ -78,7 +78,7 @@ const Floatingcta = () => {
               </a>
 
               {/* Rosa */}
-              {/* <a href="https://api.whatsapp.com/send?phone=6285887562039&text=Halo%20Kak%20Rosa%20https://leskedokteran.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT">
+              {/* <a href="https://api.whatsapp.com/send?phone=6285887562039&text=Halo%20Kak%20Rosa%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT">
                 <li className="service-item">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/WhatsApp_icon.png/598px-WhatsApp_icon.png?20200503174721"
@@ -98,7 +98,7 @@ const Floatingcta = () => {
               </a> */}
 
               {/* Lia */}
-              <a href="https://api.whatsapp.com/send?phone=6282134093567&text=Halo%20Kak%20Lia%20https://leskedokteran.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT">
+              <a href="https://api.whatsapp.com/send?phone=6282134093567&text=Halo%20Kak%20Lia%20https://bimbelkedokteranindonesia.com,%20Saya%20ingin%20daftar%20bimbel%20Supercamp%20UTBK%20SNBT">
                 <li className="service-item">
                   <img
                     src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/WhatsApp_icon.png/598px-WhatsApp_icon.png?20200503174721"

@@ -72,7 +72,8 @@ const HalamankabupatenBumn = ({ setProgress }) => {
           Bimbel Les Privat Persiapan Seleksi BUMN di Kabupaten{" "}
           {`${kabupaten.kota_kabupaten}`} #1 - Les Privat SBMPTN
         </title>
-        <link rel="canonical" href={`https://leskedokteran.com/bimbel-seleksi-bumn/kabupaten/${kabupaten.slug}`} />
+        <link rel="canonical" href={`
+https://bimbelptn.lesprivatmasukptn.com/bimbel-seleksi-bumn/kabupaten/${kabupaten.slug}`} />
       </Helmet>
       <Navbar />
       <div className="container-halaman-kabupaten">

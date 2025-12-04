@@ -13,7 +13,7 @@ const PaketBelajarIup = () => {
             <div className="title-paket-snbt">
               <h3>PAKET BELAJAR IUP UGM</h3>
               <h4 className="subtext-paket-iupkki">Materi yang dipelajari</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20UGM.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20UGM.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PAKET</button>
               </a>
             </div>
@@ -70,7 +70,7 @@ const PaketBelajarIup = () => {
             <div className="title-paket-snbt">
               <h3>PAKET BELAJAR SIMAK KKI UI</h3>
               <h4 className="subtext-paket-iupkki">Materi yang dipelajari</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Bimbel%20SIMAK%20KKI%20UI.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Bimbel%20SIMAK%20KKI%20UI.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PAKET</button>
               </a>
             </div>
@@ -95,7 +95,7 @@ const PaketBelajarIup = () => {
             <div className="title-paket-snbt">
               <h3>PAKET BELAJAR IUP UNAIR</h3>
               <h4 className="subtext-paket-iupkki">Materi yang dipelajari</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20UNAIR.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20UNAIR.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PAKET</button>
               </a>
             </div>
@@ -124,7 +124,7 @@ const PaketBelajarIup = () => {
             <div className="title-paket-snbt">
               <h3>PAKET BELAJAR IUP UNDIP</h3>
               <h4 className="subtext-paket-iupkki">Materi yang dipelajari</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20UNDIP.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20UNDIP.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PAKET</button>
               </a>
             </div>
@@ -149,7 +149,7 @@ const PaketBelajarIup = () => {
             <div className="title-paket-snbt">
               <h3>PAKET BELAJAR IUP UNPAD</h3>
               <h4 className="subtext-paket-iupkki">Materi yang dipelajari</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20UNPAD.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20UNPAD.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PAKET</button>
               </a>
             </div>
@@ -173,7 +173,7 @@ const PaketBelajarIup = () => {
             <div className="title-paket-snbt">
               <h3>PAKET BELAJAR IUP IPB</h3>
               <h4 className="subtext-paket-iupkki">Materi yang dipelajari</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20IPB.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20IPB.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PAKET</button>
               </a>
             </div>
@@ -194,7 +194,7 @@ const PaketBelajarIup = () => {
             <div className="title-paket-snbt">
               <h3>PAKET BELAJAR IUP ITS</h3>
               <h4 className="subtext-paket-iupkki">Materi yang dipelajari</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20ITS.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Bimbel%20IUP%20ITS.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PAKET</button>
               </a>
             </div>
@@ -219,7 +219,7 @@ const PaketBelajarIup = () => {
             <div className="title-paket-snbt">
               <h3>Persiapan Tes SAT College Board</h3>
               <h4 className="subtext-paket-iupkki">Materi yang dipelajari</h4>
-              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://leskedokteran.com,%20saya%20ingin%20daftar%20Bimbel%20Program%20Persiapan%20Tes%20SAT%20College%20Board.%20Mohon%20info%20selengkapnya%20...">
+              <a href="https://api.whatsapp.com/send?phone=6285774023474&text=Halo%20Kak%20Silvi%20https://bimbelkedokteranindonesia.com,%20saya%20ingin%20daftar%20Bimbel%20Program%20Persiapan%20Tes%20SAT%20College%20Board.%20Mohon%20info%20selengkapnya%20...">
                 <button className="btn-paket-snbt">PILIH PAKET</button>
               </a>
             </div>
